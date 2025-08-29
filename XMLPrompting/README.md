@@ -302,8 +302,11 @@ Add flexibility by defining **if-else scenarios** inside your prompt.
 ## 🔖 Quick Reference Tags
 
 **Structure:** `<role>` `<context>` `<task>` `<constraints>`
+
 **Output:** `<format>` `<length>` `<tone>` `<style>`
+
 **Logic:** `<if>` `<then>` `<else>` `<steps>`
+
 **Content:** `<examples>` `<variables>` `<criteria>` `<output>`
 
 ---
